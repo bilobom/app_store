@@ -1,0 +1,14 @@
+{
+  "name": "bilang-app-store-publisher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "publish:app": "node scripts/publish-app.mjs",
+    "publish:all": "node scripts/publish-folder.mjs",
+    "inspect:app": "node scripts/publish-app.mjs --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

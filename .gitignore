@@ -1,0 +1,5 @@
+dist/
+incoming/*.apk
+*.log
+.env
+.DS_Store

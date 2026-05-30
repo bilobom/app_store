@@ -1,0 +1,9 @@
+{
+  "repo": "bilobom/app_store",
+  "inputDir": "incoming",
+  "metadata": "app-store.json",
+  "type": 1,
+  "securityType": 1,
+  "draft": false,
+  "prerelease": false
+}
